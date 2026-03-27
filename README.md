@@ -1,16 +1,53 @@
-## Hi there 👋
+# 👋 Olá, eu sou a Luisa!  
+### 👩‍💻 Hi, I'm Luisa!
 
-<!--
-**Lu-isa20/Lu-isa20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas  
+🎓 Systems Analysis and Development student  
 
-Here are some ideas to get you started:
+💼 Técnica em Administração  
+💼 Technical degree in Administration  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Focada em Desenvolvimento Web  
+💻 Focused on Web Development  
+
+---
+
+## 🚀 Tecnologias | Technologies
+
+💻 Front-end  
+- HTML5  
+- CSS3  
+- JavaScript  
+
+🛠 Back-end  
+- Python (básico / basic)  
+
+🗄 Banco de Dados | Database  
+- SQL  
+
+---
+
+## 📌 Projetos em destaque | Featured Projects
+
+🔹 Em construção...  
+🔹 Coming soon...  
+
+---
+
+## 📚 Atualmente estudando | Currently learning
+
+- Desenvolvimento Web  
+- JavaScript  
+- Banco de Dados  
+
+---
+
+## 📫 Contato | Contact
+
+🔗 LinkedIn:  
+https://www.linkedin.com/in/luisa-santos-ba-br  
+
+---
+
+✨ Obrigada por visitar meu perfil!  
+✨ Thanks for visiting my profile!
