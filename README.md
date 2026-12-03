@@ -1,18 +1,14 @@
 # 👋 Olá, eu sou a Luisa!  
-### 👩‍💻 Hi, I'm Luisa!
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas  
-🎓 Systems Analysis and Development student  
 
-💼 Técnica em Administração  
-💼 Technical degree in Administration  
+💼 Técnica em Administração    
 
-💻 Focada em Desenvolvimento Web  
-💻 Focused on Web Development  
+💻 Focada em Desenvolvimento Web    
 
 ---
 
-## 🚀 Tecnologias | Technologies
+## 🚀 Tecnologias 
 
 💻 Front-end  
 - HTML5  
@@ -20,21 +16,20 @@
 - JavaScript  
 
 🛠 Back-end  
-- Python (básico / basic)  
+- Python (básico)  
 
-🗄 Banco de Dados | Database  
+🗄 Banco de Dados
 - SQL  
 
 ---
 
-## 📌 Projetos em destaque | Featured Projects
+## 📌 Projetos em destaque
 
-🔹 Em construção...  
-🔹 Coming soon...  
+🔹 Em construção...   
 
 ---
 
-## 📚 Atualmente estudando | Currently learning
+## 📚 Atualmente estudando 
 
 - Desenvolvimento Web  
 - JavaScript  
@@ -42,7 +37,7 @@
 
 ---
 
-## 📫 Contato | Contact
+## 📫 Contato 
 
 🔗 LinkedIn:  
 https://www.linkedin.com/in/luisa-santos-ba-br  
@@ -50,4 +45,4 @@ https://www.linkedin.com/in/luisa-santos-ba-br
 ---
 
 ✨ Obrigada por visitar meu perfil!  
-✨ Thanks for visiting my profile!
+
